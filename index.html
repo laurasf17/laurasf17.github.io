@@ -18,7 +18,7 @@
   <!-- ===================== MENÚ ===================== -->
   <header class="menu">
     <a href="#inicio" class="logo" aria-label="Ir al inicio">Laura Sofía</a>
-    <button class="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-nav">
+    <button type="button"class="menu-boton" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-nav">
       <span></span><span></span>
     </button>
     <nav id="menu-nav">
@@ -78,23 +78,23 @@
 
       <!-- ---------- PROYECTO 1: SWEET MAKEUP ---------- -->
       <article class="proyecto" id="sweet-makeup">
-        <div class="carrusel" aria-roledescription="carrusel" aria-label="Capturas de Sweet Makeup">
+      <div class="carrusel" role="group" aria-roledescription="carrusel" aria-label="Capturas de Sweet Makeup"></div>
           <div class="ventana">
             <div class="ventana-barra"><i></i><i></i><i></i><span>Sweet Makeup</span></div>
             <div class="carrusel-marco">
               <img src="img/inicio.webp" alt="Página de inicio de Sweet Makeup con el saludo a la usuaria y botones para explorar la tienda y descubrir looks" class="activa" width="1400" height="669">
               <img src="img/tienda.webp" alt="Tienda de Sweet Makeup con filtros por categoría y productos destacados con precio y botón para agregar al carrito" width="1400" height="681">
               <img src="img/asesora.webp" alt="Asesoría IA de Sweet Makeup con el chat abierto de la asesora de belleza" width="1400" height="681">
-              <button class="flecha anterior" aria-label="Captura anterior">‹</button>
-              <button class="flecha siguiente" aria-label="Captura siguiente">›</button>
+              <button type="button" class="flecha anterior" aria-label="Captura anterior">‹</button>
+              <button type="button" class="flecha siguiente" aria-label="Captura siguiente">›</button>
             </div>
           </div>
           <div class="carrusel-pie">
             <p class="carrusel-leyenda" aria-live="polite">Página de inicio</p>
             <div class="puntos" role="tablist" aria-label="Elegir captura">
-              <button role="tab" aria-selected="true" aria-label="Ver página de inicio" class="activo"></button>
-              <button role="tab" aria-selected="false" aria-label="Ver tienda"></button>
-              <button role="tab" aria-selected="false" aria-label="Ver asesoría IA"></button>
+              <button type="button"role="tab" aria-selected="true" aria-label="Ver página de inicio" class="activo"></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Ver tienda"></button>
+              <button type="button" role="tab" aria-selected="false" aria-label="Ver asesoría IA"></button>
             </div>
           </div>
         </div>
@@ -160,7 +160,7 @@
         </div>
         <div class="contacto-lista">
           <a href="mailto:lausaflo17@gmail.com"><span>Correo</span>lausaflo17@gmail.com</a>
-          <a href="tel:+573113195379"><span>Teléfono</span>311 319 5379</a>
+          <a href="tel:+573113195379"><span>Teléfono</span>311&nbsp;319&nbsp;5379</a>
           <a href="https://github.com/laurasf17" target="_blank" rel="noopener"><span>GitHub</span>github.com/laurasf17</a>
           <a href="HV_Laura_Salazar_ADSO_.pdf" target="_blank" rel="noopener"><span>Hoja de vida</span>Abrir el PDF</a>
         </div>
@@ -175,8 +175,8 @@
 
   <!-- Imagen ampliada -->
   <dialog id="ampliar" aria-label="Captura ampliada">
-    <button class="cerrar" aria-label="Cerrar">×</button>
-    <img src="" alt="">
+    <button type="button" class="cerrar" aria-label="Cerrar">×</button>
+    <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="">
   </dialog>
 
   <script src="js/script.js"></script>
